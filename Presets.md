@@ -10,5 +10,9 @@ Here is what should be stored in a Misha Preset:
 - - comment
 - - author
 - - tags
-- [[Skins|skin]] description dictionary
-- [[Scales|scale]] structure
+- [[skin|Skins]] description dictionary
+- base MIDI note (key) this is a dmidi
+- [[scale|Scales]] structure
+- [[capo scale|Scales]] structure for (+)/(-) buttons
+- degree button interval array [might be dictionary if we allow variable # of degree buttons]
+
