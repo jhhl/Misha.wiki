@@ -28,4 +28,7 @@ Many of these features may not be included in the product in the MVP phase. I'd 
  - accommodate harmonic minor, and expand that idea
  - microtonal scales, reading Scala files or generating them
 
+## Presets
+ - [[Presets]] should save a lot of parameters directly.
+
  
