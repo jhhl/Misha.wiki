@@ -58,3 +58,6 @@ This is still pretty understandable. But most generally, it could be considered 
 ## Scale display
 
 In the Eurorack version, the scale is displayed in a big pie with octave markers below it indicating the octave. This is not appropriate if there's a [[Chord Mode]] in effect, because the notes of the chords should be displayed in whichever octave makes sense. I'd suggest using my Tone Spiral to represent the scale, the change being the view is of a range of frequencies and not intervals. The positions of the cursor is noted in the scale,  and in chord mode, the notes in the chord.
+
+The Scale display might be a great way to soundlessly reset the cursor as opposed to the home key.
+Multi touch could be a good way to set up the chords too, if not using a preset. 
