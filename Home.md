@@ -23,7 +23,7 @@ Many of these features may not be included in the product in the MVP phase. I'd 
  - channels, velocity mapping, MIDI zoning may be needed
  - MIDI learning can map external controller buttons and other capabilities to external controllers or apps
 
-## Scales
+## [[Scales]]
  - a nice bunch of western scales
  - accommodate harmonic minor, and expand that idea
  - microtonal scales, reading Scala files or generating them
