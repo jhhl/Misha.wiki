@@ -37,16 +37,19 @@ That really means there are two scales crossing each other, in case multiple tap
 ```
 
 That works pretty well for many well - understood scales and tuning systems. 
-It can also accommodate concepts like melodic minor, which would need some adaptations to the scale scheme. in this case, the down button may not go back to the note that was used to get there via an up button:
+It can also accommodate concepts like melodic minor, which would need some adaptations to the scale scheme.  In this case, the down button may not go back to the note that was used to get there via an up button. In this case, the two different intervals collapse to the same note eventually.
 
 ```
- 0)  .  A1 <-> B1 <-> C2 <-> D2 <-> E2 <-> F2 --> G2 --> A2 <-> B2 <->  C3 ....
- 0)  .  A1 <-> B1 <-> C2 <-> D2 <-> E2 <-> F2 <-- Gb2<-- A2 <-> B2 <->  C3 ....
+  (we need a notation that separates the up and down intervals, I'm using |.)
+            2,     1,     2,     2,     1,    3|2,   1|2,   2,     1
+   ...  A1 <-> B1 <-> C2 <-> D2 <-> E2 <-> F2 --> Gb2--> A2 <-> B2 <->  C3 ...
+   ...  A1 <-> B1 <-> C2 <-> D2 <-> E2 <-> F2 <-- G2 <-- A2 <-> B2 <->  C3 ...
 
         0       1      2      3       4     5     6      7      8       9
 ```
+This simple trick can make for a huge number of variant scales and hidden melodies. It can cause trouble if the ups and downs don't collapse and end up repeating for the interval same though. 
 
-This is still pretty understandable. But most generally, it could be considered a directed graph with 9 (in this case) directed rays to the next node. And since the nodes can have any value, the same note can be several places in the graph with different rays mapped to the degree buttons. 
+This is still pretty understandable. But most generally, the scale could be considered a directed graph with 9 (in this case) directed rays to the next node.  And since the nodes can have any value, the same note can be several places in the graph with different rays mapped to the degree buttons. 
 ```
                                  cursor 
         | -4  | -3  | -2  | -1  | 0   |  1  |  2  |  3  |  4  |
@@ -55,6 +58,9 @@ This is still pretty understandable. But most generally, it could be considered 
    1 C#2|6 F#1|8 G#1|10A#1|0  C2|1 C#2| 3 D#2|5 F2|6 F#2|8 G#2|    
     
 ```
+
+In this case, it starts acting like the program [NODAL](http://nodalmusic.com/index.html). Nodal is awesome and I think abandonware. 
+
 ## Scale display
 
 In the Eurorack version, the scale is displayed in a big pie with octave markers below it indicating the octave. This is not appropriate if there's a [[Chord Mode]] in effect, because the notes of the chords should be displayed in whichever octave makes sense. I'd suggest using my Tone Spiral to represent the scale, the change being the view is of a range of frequencies and not intervals. The positions of the cursor is noted in the scale,  and in chord mode, the notes in the chord.
